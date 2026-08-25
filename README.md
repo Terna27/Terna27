@@ -1,16 +1,75 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Terna Peter Kpensalen</h1>
+<h3 align="center">Software Developer & Cybersecurity Enthusiast based in Nigeria</h3>
 
-<!--
-**theshadowroot/theshadowroot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=Backend+Development+%7C+Go+%2F+Python+%2F+JavaScript;Web+App+Penetration+Testing;Threat+Analysis+%26+Digital+Security+Training;Building+resilient%2C+secure+full-stack+systems" alt="Typing SVG" />
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <a href="https://linkedin.com/in/pete-terna"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:Ternapeter9@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <img src="https://img.shields.io/badge/Location-Nigeria-2E9EF7?style=for-the-badge&logo=googlemaps&logoColor=white" />
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🚀 About Me
+
+- 🔭 Currently a **Fellow at Learn2Earn_NG**, building full-stack solutions in peer-to-peer engineering sprints
+- 🛡️ Previously a **Cybersecurity Intern at BDIC** — trained 10,000+ civil servants on digital hygiene and ran penetration tests on web apps
+- 🌍 **State Ambassador (Benue State)** for Codefest Africa — mentored 3,000+ youths in hackathons and digital skills programs
+- ⚙️ I build backend services with an emphasis on code optimization and security standards
+- 📫 Reach me at **Ternapeter9@gmail.com**
+
+---
+
+### 🧰 Tech Stack
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=go,python,js,react,html,css,bootstrap,mysql,git,github" />
+</p>
+
+<p align="left">
+  <img src="https://img.shields.io/badge/REST%20APIs-005571?style=flat-square&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/JSON-000000?style=flat-square&logo=json&logoColor=white" />
+</p>
+
+---
+
+### 📊 GitHub Stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Tena-byte&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tena-byte&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Tena-byte&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Tena-byte&theme=tokyonight&no-frame=true&row=1&column=6" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Tena-byte&theme=tokyo-night&hide_border=true" />
+</p>
+
+---
+
+### 📜 Certifications
+
+- 🎓 Industrial Cybersecurity Essentials — Cisco Networking Academy / BDIC (Apr 2026)
+- 🎓 Cyber Threat Management — Cisco Networking Academy / BDIC (Mar 2026)
+
+### 🌐 Languages
+
+English (Fluent) · French (Basic)
+
+---
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Tena-byte&style=flat-square&color=2E9EF7" alt="profile views" />
+</p>
+
+<p align="center">⭐️ Explore my pinned repos below for backend and security-focused projects.</p>
