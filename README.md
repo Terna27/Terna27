@@ -39,20 +39,20 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Tena-byte&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tena-byte&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://Terna27.vercel.app/api?username=Terna27&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+  <img height="165" src="https://Terna27.vercel.app/api/top-langs/?username=Terna27&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Tena-byte&theme=tokyonight&hide_border=true" />
+  <img src="https://Terna27.herokuapp.com/?user=Terna27&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Tena-byte&theme=tokyonight&no-frame=true&row=1&column=6" />
+  <img src="https://Terna27.vercel.app/?username=Terna27&theme=tokyonight&no-frame=true&row=1&column=6" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Tena-byte&theme=tokyo-night&hide_border=true" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Terna27&theme=tokyo-night&hide_border=true" />
 </p>
 
 ---
@@ -69,7 +69,7 @@ English (Fluent) · French (Basic)
 ---
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Tena-byte&style=flat-square&color=2E9EF7" alt="profile views" />
+  <img src="https://komarev.com/ghpvc/?username=Terna27&style=flat-square&color=2E9EF7" alt="profile views" />
 </p>
 
 <p align="center">⭐️ Explore my pinned repos below for backend and security-focused projects.</p>
