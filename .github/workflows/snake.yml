@@ -23,6 +23,17 @@ jobs:
           outputs: |
             dist/github-snake-red.svg?palette=github-dark&color_snake=#ff2e2e&color_dots=#161b22,#4a0e17,#8c1623,#cf1f32,#ff4d5e
 
+      - name: Slow down snake animation
+        run: |
+          python3 -c '
+          import re
+          path = "dist/github-snake-red.svg"
+          svg = open(path).read()
+          svg = re.sub(r"(\d+(?:\.\d+)?)ms", lambda m: f"{float(m.group(1))*2.5:.0f}ms", svg)
+          svg = re.sub(r"animation:([^;\}]+?)(\d+(?:\.\d+)?)s", lambda m: f"animation:{m.group(1)}{float(m.group(2))*2.5:.2f}s", svg)
+          open(path, "w").write(svg)
+          '
+
       - name: Push github-snake-red.svg to the output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
