@@ -39,16 +39,16 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://Terna27.vercel.app/api?username=Terna27&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="165" src="https://Terna27.vercel.app/api/top-langs/?username=Terna27&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=Terna27&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Terna27&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-  <img src="https://Terna27.herokuapp.com/?user=Terna27&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=Terna27&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-  <img src="https://Terna27.vercel.app/?username=Terna27&theme=tokyonight&no-frame=true&row=1&column=6" />
+  <img src="https://github-profile-trophy.vercel.app/?username=Terna27&theme=tokyonight&no-frame=true&row=1&column=6" />
 </p>
 
 <p align="center">
@@ -59,8 +59,15 @@
 
 ### 📜 Certifications
 
-- 🎓 Industrial Cybersecurity Essentials — Cisco Networking Academy / BDIC (Apr 2026)
-- 🎓 Cyber Threat Management — Cisco Networking Academy / BDIC (Mar 2026)
+- 🎓 **Ethical Hacker** — Cisco Networking Academy / BDIC Academy *(Sep 2026)* • `Cert ID: 2c508c4e-f684-4fcf-9c83-099b05a49129`
+- 🎓 **ATF AI Challenge – AI School (Phase 1)** — African Technology Forum / Google.org *(2026)* • `Cert ID: 6ad6a07976a7622b0000fc9a` • [Verify](https://learn.atfchallenge.org/certificate-verification)
+- 🎓 **AI Training and Evaluations: The Basics** — Sovrano AI *(Nov 2026)* • `Cert ID: SOV-GEMK6W7T`
+- 🎓 **Python Essentials 2** — Cisco Networking Academy / Python Institute *(Aug 2026)* • `Cert ID: d8fda618-46f5-44d7-b1ae-f415746eceb3`
+- 🎓 **Python Essentials 1** — Cisco Networking Academy / Python Institute *(Aug 2026)* • `Cert ID: 05b50a53-b5bf-4c5a-8562-8c9a1311a829`
+- 🎓 **JavaScript Essentials 1** — Cisco Networking Academy / BDIC Academy *(Aug 2026)* • `Cert ID: a4b4ccf5-7acd-4715-bd55-341e5f861f8c`
+- 🎓 **Industrial Cybersecurity Essentials** — Cisco Networking Academy / BDIC Academy *(Apr 2026)* • `Cert ID: ca6e4db0-5686-4aea-91b6-9f263483ac38`
+- 🎓 **Cyber Threat Management** — Cisco Networking Academy / BDIC Academy *(Mar 2026)* • `Cert ID: d5909b10-f8b2-4085-b310-4f6e6d0260a6`
+- 🎓 **CSS & JavaScript – Certification Course for Beginners** — YouAccel *(Aug 2022)* • `Cert ID: 16455398-YA`
 
 ### 🌐 Languages
 
@@ -73,3 +80,4 @@ English (Fluent) · French (Basic)
 </p>
 
 <p align="center">⭐️ Explore my pinned repos below for backend and security-focused projects.</p>
+```[cite: 7, 8, 9, 10, 11, 12, 13, 14]
