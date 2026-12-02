@@ -58,6 +58,9 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/Terna27/Terna27/output/github-snake-red.svg" alt="Red Contribution Snake" />
 </p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Terna27/Terna27/output/github-snake-red.svg" alt="Red Contribution Snake" />
+</p>
 ---
 
 ### 📜 Certifications
