@@ -55,6 +55,9 @@
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Terna27&theme=tokyo-night&hide_border=true" />
 </p>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Terna27/Terna27/output/github-snake-red.svg" alt="Red Contribution Snake" />
+</p>
 ---
 
 ### 📜 Certifications
