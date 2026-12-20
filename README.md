@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Terna Peter Kpensalen</h1>
-<h3 align="center">A Full-Stack Software Developer & Cybersecurity Enthusiast based in Nigeria</h3>
+<h3 align="center">A Full-Stack Software Engineer & Cybersecurity Enthusiast based in Nigeria</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=Backend+Development+%7C+Go+%2F+Python+%2F+JavaScript;Web+App+Penetration+Testing;Threat+Analysis+%26+Digital+Security+Training;Building+resilient%2C+secure+full-stack+systems" alt="Typing SVG" />
